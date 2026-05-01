@@ -913,17 +913,78 @@ body {
 
 /* ── RESPONSIVE ── */
 @media (max-width: 768px) {
+  /* Nav */
   .lp-nav-links { display: none; }
   .lp-hamburger { display: flex; }
+
+  /* Hero */
   .lp-hero { flex-direction: column; text-align: center; padding-top: 5rem; }
   .lp-hero-content { max-width: 100%; }
   .lp-hero-sub { margin: 0 auto 2rem; }
-  .lp-hero-actions { justify-content: center; }
+  .lp-hero-actions { justify-content: center; flex-wrap: wrap; }
   .lp-hero-stats { justify-content: center; }
   .lp-hero-visual { margin-top: 2rem; transform: scale(0.85); }
-  .lp-section-title--left { text-align: center; }
-  .lp-solution-wrap { flex-direction: column; gap: 2rem; }
-  .lp-contact-wrap { flex-direction: column; }
-  .lp-footer-bottom { flex-direction: column; text-align: center; }
   .lp-hero-img { display: none; }
+  .lp-section-title--left { text-align: center; }
+
+  /* Solution */
+  .lp-solution-wrap { flex-direction: column; gap: 2rem; }
+
+  /* Steps */
+  .lp-steps-grid { grid-template-columns: 1fr; }
+
+  /* Demo tabs */
+  .lp-demo-tab-btns { flex-direction: column; }
+  .lp-demo-panel { flex-direction: column; padding: 1.25rem; gap: 1.5rem; }
+  .lp-demo-panel-img { width: 100%; }
+  .lp-screenshot--phone { max-height: 320px; }
+  .lp-screenshot--desktop { max-width: 100%; }
+
+  /* Features */
+  .lp-features-grid { grid-template-columns: 1fr 1fr; }
+
+  /* Reviews */
+  .lp-reviews-grid { grid-template-columns: 1fr; }
+
+  /* Video grid */
+  .lp-video-grid { grid-template-columns: 1fr; }
+
+  /* Gallery — phone grid: 3 columns on mobile */
+  .glr-phone-grid { grid-template-columns: repeat(3, 1fr); gap: 1rem 0.6rem; }
+  .glr-cap-desc { display: none; } /* hide long desc on small screens */
+  .glr-cap-label { font-size: 0.72rem; }
+
+  /* Gallery — desktop grid: full width single column */
+  .glr-desk-grid { grid-template-columns: 1fr; }
+
+  /* Team grid */
+  .lp-team-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Contact */
+  .lp-contact-wrap { flex-direction: column; }
+
+  /* Footer */
+  .lp-footer-bottom { flex-direction: column; text-align: center; gap: 0.5rem; }
+  .lp-footer-inner { flex-direction: column; gap: 2rem; }
+
+  /* Lightbox */
+  .lp-lightbox-inner { flex-direction: column; gap: 0.5rem; }
+  .lp-lb-img { max-width: 92vw; max-height: 60vh; }
+  .lp-lb-nav { width: 40px; height: 40px; font-size: 1.75rem; }
+  .lp-lb-caption { bottom: -56px; font-size: 0.78rem; }
+
+  /* Section padding */
+  .lp-section { padding: 3.5rem 1rem; }
+  .lp-container { padding: 0 1rem; }
 }
+
+@media (max-width: 480px) {
+  /* Smallest phones */
+  .lp-hero-title { font-size: 2.2rem; }
+  .lp-section-title { font-size: 1.6rem; }
+  .glr-phone-grid { grid-template-columns: repeat(2, 1fr); }
+  .lp-team-grid { grid-template-columns: 1fr 1fr; }
+  .lp-features-grid { grid-template-columns: 1fr; }
+  .lp-video-card { border-radius: 14px; }
+}
+
